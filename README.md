@@ -1,0 +1,31 @@
+# Ocean Staffing Solutions website
+
+A static site with four pages. There is no server or database to run. Open `index.html` to view it.
+
+| Page | File |
+| --- | --- |
+| Home | `index.html` |
+| Our workers | `workers.html` |
+| About us | `about.html` |
+| Contact and request form | `request.html` |
+
+## Going live
+
+1. Open `js/config.js` and replace the demo phone and email with the real ones. This updates every page.
+2. Upload the whole folder to any web host, such as Netlify, Cloudflare Pages, GitHub Pages or cPanel.
+3. Send one test request from the live site. FormSubmit emails an activation link to the inbox.
+4. Click that link, then send a second test. Requests now arrive as emails.
+
+While the email ends in `example.com`, the form is in demo mode. It sends nothing and shows a preview of the email.
+
+The form uses FormSubmit (formsubmit.co), which passes each request on as an email. It only sends from a real web address, not from a file opened on your computer.
+
+## Images
+
+- Logo files are in `images/logo/`. Use the `-light` versions on dark backgrounds.
+- From the client: `yard-crew`, `team`, `warehouse-crew`, and in `roles/`: `warehouse-associate`, `construction-worker`, `general-labourer`, `yard-shop-helper`.
+- All other photos are from Unsplash, free for commercial use under the Unsplash License.
+
+## Changing the types of worker
+
+Each type appears in `workers.html`, in the dropdowns in `index.html` and `request.html`, and in the `ROLES` list in `js/site.js`. Use the same id in all of them, and name the photo `images/roles/<id>.webp`.

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Request workers | Ocean Staffing Solutions</title>
+<meta name="description" content="Send Ocean Staffing Solutions a request for workers, or contact us by phone or email.">
+<meta name="theme-color" content="#073b46">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="images/logo/logo.svg" width="159" height="46" alt="Ocean Staffing Solutions, home"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="workers.html">Our workers</a><a href="about.html">About us</a><a href="request.html" aria-current=page>Contact</a><a class="btn" href="request.html">Request workers</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="title"><div class="wrap"><h1>Request workers</h1><p>Tell us who you need and where. Your request goes straight to our inbox.</p></div></section>
+<div class="wrap req">
+  <div>
+    <noscript><p class="empty">This form needs JavaScript. Please call or email us instead.</p></noscript>
+    <form id="request" novalidate>
+      <fieldset><legend>Your crew</legend>
+        <ul class="crew" id="crew"></ul>
+        <p class="empty" id="crew-empty">No workers added yet. Choose a type below, or <a href="workers.html">browse all workers</a>.</p>
+        <div class="addrow"><label for="add-role">Add a type of worker</label><select id="add-role" aria-describedby="add-role-err"><option value="">Choose a type of worker</option><optgroup label="Warehouse and moving"><option value="warehouse-associate">Warehouse associate</option><option value="forklift-operator">Forklift operator</option><option value="mover">Mover</option></optgroup><optgroup label="Construction and general labour"><option value="construction-worker">Construction worker</option><option value="general-labourer">General labourer</option><option value="handyman">Handyman</option><option value="yard-shop-helper">Yard or shop helper</option></optgroup><optgroup label="Factory and food processing"><option value="factory-worker">Factory worker</option><option value="production-worker">Production worker</option><option value="meat-fish-processing">Meat or fish processing worker</option></optgroup><optgroup label="Cleaning and grounds"><option value="cleaner">Cleaner</option><option value="landscaper">Landscaper</option><option value="snow-removal">Snow removal worker</option></optgroup><optgroup label="Restaurant and retail"><option value="restaurant-service">Restaurant service staff</option><option value="waiter-kitchen-helper">Waiter or kitchen helper</option><option value="cashier">Cashier or customer service rep</option></optgroup><optgroup label="Driving and security"><option value="van-driver">Van driver</option><option value="truck-driver">Truck driver</option><option value="security-guard">Security guard</option></optgroup><option value="other">Other (describe it below)</option></select><p class="err" id="add-role-err" hidden></p></div>
+      </fieldset>
+      <fieldset><legend>The job</legend><div class="fields">
+        <div><label for="location">Work location</label><input id="location" name="location" type="text" autocomplete="off" required aria-describedby="location-err"><p class="err" id="location-err" hidden></p></div>
+        <div><label for="start">Start date <i>(optional)</i></label><input id="start" name="start" type="date" aria-describedby="start-err"><p class="err" id="start-err" hidden></p></div>
+        <div><label for="duration">How long</label><select id="duration" name="duration"><option>Not sure yet</option><option>One day</option><option>Up to a week</option><option>A few weeks</option><option>A season or project</option><option>Ongoing</option></select><p class="err" id="duration-err" hidden></p></div>
+        <div><label for="shift">Shift</label><select id="shift" name="shift"><option>Day</option><option>Evening</option><option>Night</option><option>Mixed or flexible</option></select><p class="err" id="shift-err" hidden></p></div>
+        <div class=wide><label for="details">Details <i>(optional)</i></label><textarea id="details" name="details" aria-describedby="details-err" placeholder="Start time, safety gear, tickets or licences needed"></textarea><p class="err" id="details-err" hidden></p></div>
+      </div></fieldset>
+      <fieldset><legend>Your contact details</legend><div class="fields">
+        <div><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err"><p class="err" id="name-err" hidden></p></div>
+        <div><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization" required aria-describedby="company-err"><p class="err" id="company-err" hidden></p></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err"><p class="err" id="email-err" hidden></p></div>
+        <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-err"><p class="err" id="phone-err" hidden></p></div>
+      </div></fieldset>
+      <p class="trap" aria-hidden="true"><label for="website">Leave this empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></p>
+      <div class="send"><button class="btn" type="submit">Send request</button><p>We use these details only to reply to your request.</p></div>
+      <div class="fail" id="fail" role="alert" hidden></div>
+    </form>
+    <section class="done" id="done" hidden></section>
+  </div>
+  <aside class="side"><img src="images/city.webp" width="1920" height="1280" loading="lazy" alt="Vancouver skyline and port at sunset">
+    <div><h2>Rather talk?</h2><dl>
+      <dt>Phone</dt><dd><a data-phone href="tel:+16045550199">(604) 555-0199</a></dd>
+      <dt>Email</dt><dd><a data-email href="mailto:xyz@example.com">xyz@example.com</a></dd>
+      <dt>Area</dt><dd>British Columbia, Canada</dd></dl></div></aside>
+</div>
+</main>
+<div class="tape"></div>
+<footer class="foot">
+  <div class="wrap">
+    <div><a class="logo" href="index.html"><img src="images/logo/logo-light.svg" width="193" height="56" alt="Ocean Staffing Solutions, home"></a>
+      <p>Workers for warehouses, job sites, kitchens, shops and roads across British Columbia.</p></div>
+    <ul><li><a href="index.html">Home</a></li><li><a href="workers.html">Our workers</a></li><li><a href="about.html">About us</a></li><li><a href="request.html">Contact</a></li></ul>
+    <ul><li><a data-phone href="tel:+16045550199">(604) 555-0199</a></li><li><a data-email href="mailto:xyz@example.com">xyz@example.com</a></li><li>British Columbia, Canada</li></ul>
+    <small>© <span data-year>2026</span> Ocean Staffing Solutions Inc.</small>
+  </div>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+<script src="js/request.js"></script>
+</body>
+</html>
