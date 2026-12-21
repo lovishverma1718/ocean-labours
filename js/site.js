@@ -19,12 +19,6 @@ window.ROLES = {
   "cleaner": "Cleaner",
   "landscaper": "Landscaper",
   "snow-removal": "Snow removal worker",
-  "restaurant-service": "Restaurant service staff",
-  "waiter-kitchen-helper": "Waiter or kitchen helper",
-  "cashier": "Cashier or customer service rep",
-  "van-driver": "Van driver",
-  "truck-driver": "Truck driver",
-  "security-guard": "Security guard",
   "other": "Other"
 };
 
