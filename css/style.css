@@ -281,3 +281,12 @@ a.add{display:inline-flex;align-items:center;color:inherit;text-decoration:none}
   .types.pair a{aspect-ratio:16/10}
   .roles{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Rows of extra photos */
+.more{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,24px)}
+.more img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r)}
+.work .more{order:3}
+@media(max-width:540px){
+  .more{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .more img:first-child{grid-column:1/-1}
+}
