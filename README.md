@@ -27,6 +27,7 @@ The form uses FormSubmit (formsubmit.co), which passes each request on as an ema
 - `images/more/` has the rows of extra photos: three for each main section on the home page and three for the About page.
 - Photos are from Unsplash and Pexels, free for commercial use under their licences.
 - The Amazon building photo (`images/sections/warehouse.webp`) was supplied by the client. Confirm they have the right to use it.
+- The client also supplied `roles/forklift-operator.webp`, `roles/warehouse-associate.webp`, `more/warehouse-2.webp` and `more/warehouse-3.webp`. They look like stock photos, so confirm the licence for each.
 - The client's own photos (`PHOTO-*.jpeg`) were the brief for the rest and are kept out of the repo.
 
 ## Changing the types of worker
