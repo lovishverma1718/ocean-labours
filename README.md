@@ -26,8 +26,8 @@ The form uses FormSubmit (formsubmit.co), which passes each request on as an ema
 - `images/roles/` has one 1200 × 900 photo per type of worker. `images/sections/` has the large and small photos for the four main lines of work on the home page.
 - `images/more/` has the rows of extra photos: three for each main section on the home page and three for the About page.
 - Photos are from Unsplash and Pexels, free for commercial use under their licences.
-- The Amazon building photo (`images/sections/warehouse.webp`) is from Wikimedia Commons and is in the public domain (CC0).
-- The client's own photos (`PHOTO-*.jpeg`) were the brief for these and are kept out of the repo.
+- The Amazon building photo (`images/sections/warehouse.webp`) was supplied by the client. Confirm they have the right to use it.
+- The client's own photos (`PHOTO-*.jpeg`) were the brief for the rest and are kept out of the repo.
 
 ## Changing the types of worker
 
